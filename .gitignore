@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.npm
+
+# Build outputs
+dist/
+build/
+
+# Environment files (NEVER commit these)
+.env
+.env.local
+.env.production
+.env.*.local
+gcs-key.json
+*.key.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads (local dev only)
+backend/uploads/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# PM2
+.pm2/
+
+# Coverage
+coverage/
